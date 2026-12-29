@@ -1,5 +1,7 @@
 # PRIVACYGUARD — Client-Side PII Sanitization & Document Intelligence Platform
 
+[![PrivacyGuard CI](https://github.com/pranavp2977-create/H2S_google/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/pranavp2977-create/H2S_google/actions/workflows/ci.yml)
+
 PrivacyGuard is a browser-native cybersecurity and data privacy dashboard that identifies document formats and categories, detects and validates sensitive Personally Identifiable Information (PII), applies three distinct redaction policies, and generates privacy-safe audit reports — **100% inside the browser with zero backend uploads**.
 
 ---
